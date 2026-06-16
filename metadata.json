@@ -1,0 +1,6 @@
+{
+  "name": "KiLagbe Studio",
+  "description": "AI Assistant for food delivery merchants to manage and create assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
